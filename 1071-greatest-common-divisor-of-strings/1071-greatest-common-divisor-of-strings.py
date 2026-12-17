@@ -15,11 +15,3 @@ class Solution(object):
             divisor = divisor[:-1]
 
         return divisor
-
-        # for i in shorter:
-        #     divisor = divisor + i
-
-        #     if (longer.replace(divisor, "")=="" and shorter.replace(divisor, "")==""):
-        #         gcd = divisor
-        
-        # return gcd
