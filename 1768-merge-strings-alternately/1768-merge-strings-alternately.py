@@ -1,4 +1,11 @@
-class Solution:
-    def mergeAlternately(self, word1: str, word2: str) -> str:
-        n = min(len(word1), len(word2))
-        return "".join(a + b for a, b in zip(word1, word2)) + word1[n:] + word2[n:]
+class Solution():
+    def mergeAlternately(self, word1, word2):
+        res = []
+        i = 0
+        while i < len(word1) or i < len(word2):
+            if i < len(word1):
+                res.append(word1[i])
+            if i < len(word2):
+                res.append(word2[i])
+            i += 1
+        return "".join(res)
