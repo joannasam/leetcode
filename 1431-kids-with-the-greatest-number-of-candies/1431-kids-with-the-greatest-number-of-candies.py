@@ -2,11 +2,10 @@
 # [true, true, false, false, ]
 class Solution:
     def kidsWithCandies(self, candies: list[int], extraCandies: int) -> list[bool]:
-        result = []
         m = max(candies)
-        for i in candies:
+        for ind, i in enumerate(candies):
             if i + extraCandies >= m:
-                result.append(True)
+                candies[ind] = 1
             else:
-                result.append(False)
-        return result
+                candies[ind] = 0
+        return [bool(x) for x in candies]
