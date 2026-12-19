@@ -7,7 +7,6 @@ class Solution:
                 flowerbed[b] = 1
                 flowers += 1
             b += 1
-        print(flowers)
         return True if n<=flowers else False
 
 
