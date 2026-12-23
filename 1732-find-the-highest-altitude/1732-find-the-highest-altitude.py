@@ -1,5 +1,6 @@
 class Solution:
     def largestAltitude(self, gain: list[int]) -> int:
+        # Solution
         altitudes = []
         alt = 0
         while gain:
