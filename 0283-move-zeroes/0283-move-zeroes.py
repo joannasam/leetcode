@@ -1,8 +1,8 @@
 class Solution:
     def moveZeroes(self, nums: list[int]) -> None:
         if not all(nums) or any(nums):
-            i = len(nums)-1
-            while (i>=0):
+            i, moves, zeros = len(nums)-1, 0, nums.count(0)
+            while (i>=0) and moves<zeros:
                 if nums[i] == 0:
                     del nums[i]
                     nums.append(0)
