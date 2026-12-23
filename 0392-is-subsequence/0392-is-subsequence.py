@@ -9,8 +9,6 @@ class Solution:
                 if s[0] in t:
                     t = t[t.find(s[0])+1:]
                     s = s[1:]
-                    print(t)
-                    print(s)
                 else: return False
             return True
 
