@@ -1,7 +1,7 @@
 from bisect import bisect_right
 class RecentCounter:
     def __init__(self):
-        self.counter = [] # initializing
+        self.counter = []
 
     def ping(self, t: int) -> int:
         self.counter.append(t)
