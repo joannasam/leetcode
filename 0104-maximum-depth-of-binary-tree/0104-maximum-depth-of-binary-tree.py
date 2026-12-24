@@ -13,8 +13,5 @@ class Solution:
         else:
             l = self.maxDepth(root.left)
             r = self.maxDepth(root.right)
-            if (r>l):
-                return r+1
-            else:
-                return l+1
+            return max(l,r) + 1
         
