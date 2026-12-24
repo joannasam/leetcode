@@ -8,7 +8,7 @@ class RecentCounter:
         if len(self.counter)==0:
             return null
         else:
-           return len(self.counter) - bisect_right(self.counter, t - 3001)
+            return len(self.counter) - bisect_right(self.counter, t - 3001)
         
         
 # Your RecentCounter object will be instantiated and called as such:
