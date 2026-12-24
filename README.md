@@ -62,4 +62,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1207-unique-number-of-occurrences](https://github.com/joannasam/leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/joannasam/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/joannasam/leetcode/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/joannasam/leetcode/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/joannasam/leetcode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
